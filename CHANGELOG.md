@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.2 (2026-12-23)
+
+- 插件安装清单新增 Cordis 4.2.2-alpha.1、Schemastery 3.20.2-alpha.1，保留原版本范围。
+- The plugin manifest now accepts Cordis 4.2.2-alpha.1, Schemastery 3.20.2-alpha.1. Previous version ranges remain in the manifest.
+
 ## 0.9.1 (2026-11-10)
 
 - Require explicit account-add and QR actions before starting sign-in. Empty pages, navigation, status refresh and reopening no longer request QR codes; existing attempts retain automatic verification and cancellation.
