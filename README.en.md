@@ -100,6 +100,8 @@ For an owned Taobao order, get_payment_options reads the official amount and sel
 
 ## Installation and validation
 
+Version 0.9.4 targets DSH 0.4.0-alpha.2 with the Cordis standard timer service for Host scheduling.
+
 Optional ingredient groups with zero allowance keep base variants available and disable extras. Zero is never interpreted as unlimited. Contradictory defaults, required extras or quantity rules stop the operation.
 
 Install a fixed Git SHA through the managed DSH plugin installer. The package ships lib/ directly and has no build step. Run npm run check and npm test. Chinese documentation in README.md describes each configuration field, platform API and prior live validation. Migration guidance is in MIGRATION-0.3.0.md.

@@ -81,7 +81,7 @@ test('a preview tick persists its claim before notification and does not run twi
     effect(create) { disposers.push(create()) },
     tools: { register() { return () => {} } },
     skills: { registerProvider() { return () => {} } },
-    timer: { interval(fn) { callback = fn; return () => {} } },
+    std: { timer: { interval(fn) { callback = fn; return () => {} } } },
   }
   try {
     apply(ctx, Config({ dryRun: true, headless: true, maxOrderAmount: 35, dailyBudget: 50,

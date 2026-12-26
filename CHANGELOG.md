@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.4 (2026-12-26)
+
+- Host 定时任务轮询使用 Cordis 标准定时器，面向 DSH 0.4.0-alpha.2。
+- Host task polling uses the Cordis standard timer service for DSH 0.4.0-alpha.2.
+
 ## 0.9.3 (2026-12-23)
 
 - 插件安装清单新增 Cordis 4.2.2-alpha.3、Schemastery 3.20.2-alpha.3，保留原版本范围。
