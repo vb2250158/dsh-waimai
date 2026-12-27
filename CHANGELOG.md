@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.5 (2026-12-26)
+
+- 插件安装清单支持 Cordis 4.3.0、Schemastery 3.21.0，并保留原有版本支持。
+- The plugin manifest accepts Cordis 4.3.0 and Schemastery 3.21.0 alongside the previously supported versions.
+
 ## 0.9.4 (2026-12-26)
 
 - Host 定时任务轮询使用 Cordis 标准定时器，面向 DSH 0.4.0-alpha.2。
