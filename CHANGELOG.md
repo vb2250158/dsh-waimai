@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.6 (2026-12-29)
+
+- 安装清单增加 Cordis 4.3.1-alpha.1 和 Schemastery 3.21.1-alpha.1，保留既有版本范围。
+- The manifest also accepts Cordis 4.3.1-alpha.1 and Schemastery 3.21.1-alpha.1.
+
 ## 0.9.5 (2026-12-26)
 
 - 插件安装清单支持 Cordis 4.3.0、Schemastery 3.21.0，并保留原有版本支持。

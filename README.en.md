@@ -100,7 +100,7 @@ For an owned Taobao order, get_payment_options reads the official amount and sel
 
 ## Installation and validation
 
-Version 0.9.5 supports DSH 0.4.0-alpha.2 and 0.4.0-rc.1 with the Cordis standard timer service for Host scheduling.
+Version 0.9.6 supports DSH 0.4.0-alpha.2, 0.4.0-rc.1 and 0.4.1-alpha.1 with the Cordis standard timer service for Host scheduling.
 
 Optional ingredient groups with zero allowance keep base variants available and disable extras. Zero is never interpreted as unlimited. Contradictory defaults, required extras or quantity rules stop the operation.
 

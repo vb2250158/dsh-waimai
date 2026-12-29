@@ -163,7 +163,7 @@ Agent 推荐时调用 `show_order`，只能使用当前菜单中的真实 `itemI
 
 ## 安装与开发
 
-0.9.5 支持 DSH 0.4.0-alpha.2 和 0.4.0-rc.1，Host 端通过 Cordis 标准定时器调度定时任务。
+0.9.6 支持 DSH 0.4.0-alpha.2、0.4.0-rc.1 和 0.4.1-alpha.1，Host 端通过 Cordis 标准定时器调度定时任务。
 
 ```bash
 npm install
